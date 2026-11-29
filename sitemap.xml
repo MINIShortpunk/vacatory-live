@@ -4,12 +4,6 @@
     <loc>https://vacatory.com/</loc>
   </url>
   <url>
-    <loc>https://vacatory.com/firms.html</loc>
-  </url>
-  <url>
-    <loc>https://vacatory.com/chambers.html</loc>
-  </url>
-  <url>
     <loc>https://vacatory.com/deadlines.html</loc>
   </url>
   <url>
@@ -3441,4 +3435,7 @@
   <url><loc>https://vacatory.com/firms/mayer-brown/</loc></url>
   <url><loc>https://vacatory.com/firms/lawrence-stephens/</loc></url>
   <url><loc>https://vacatory.com/firms/wilsons-solicitors/</loc></url>
+  <url>
+    <loc>https://vacatory.com/pupillage.html</loc>
+  </url>
 </urlset>
