@@ -948,20 +948,7 @@
   }
 
   function renderActionLinks(record, officialUrl) {
-    const data = getData();
-
-    const providerUrl =
-      data.providerProfileUrl(record);
-
     const links = [];
-
-    if (providerUrl && ["law_firm", "barristers_chambers"].includes(record.providerType)) {
-      links.push(`
-        <a class="deadline-action-link" href="${escapeHtml(providerUrl)}">
-          View ${escapeHtml(record.providerName)} profile
-        </a>
-      `);
-    }
 
     if (officialUrl) {
       links.push(`
